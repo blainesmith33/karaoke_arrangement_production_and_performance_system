@@ -1,5 +1,7 @@
 # Karaoke Arrangement, Production, and Performance System
 
+> **Canonical repository status (2026-12-08):** This branch currently contains documentation only. The described capabilities and proposed deliverables are design targets, not verified implementations in this repository.
+
 ## KAPPS
 
 KAPPS is an AI-assisted system for creating, managing, and performing professional-quality karaoke arrangements.
